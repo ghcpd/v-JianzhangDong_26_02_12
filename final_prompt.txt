@@ -1,0 +1,12 @@
+Hey, got a Python project with broken dependencies. The tests aren't passing and I suspect it's due to issues in requirements.txt.
+
+Need you to:
+- Create a new "issue_fixed" folder (don't modify original files)
+- Fix requirements.txt with compatible versions and backup the old one
+- Generate report.json documenting the changes
+- Set up fresh .venv with fixed deps
+- Create setup scripts (Dockerfile, setup.sh, run_test.bat/sh)
+- Build auto_test.py that runs all tests and logs to logs/test_run.log
+- Add README.md and update .gitignore
+
+Critical: All tests in tests/ folder must pass without modifying them. Just fix the dependencies and make it work.
