@@ -1,0 +1,17 @@
+{
+  "original_requirements": "requirements_old.txt",
+  "fixed_requirements": "requirements.txt",
+  "changes": {
+    "fastapi": "0.100.0 -> 0.115.0",
+    "uvicorn": "0.22.0 -> 0.30.0",
+    "pydantic": "1.10.14 -> 2.12.5",
+    "pandas": "1.5.3 -> 3.0.0",
+    "numpy": "2.1.0 -> 2.4.2",
+    "httpx": "0.24.1 -> 0.28.0",
+    "loguru": "0.6.0 -> 0.7.2",
+    "python-dotenv": "0.21.0 -> 1.0.0",
+    "pytest": "7.2.0 -> 8.0.0",
+    "pytest-asyncio": "0.20.0 -> 0.23.0"
+  },
+  "reason": "Updated to compatible versions for Python 3.14.3. Original versions had compatibility issues with numpy 2.x and pandas."
+}
